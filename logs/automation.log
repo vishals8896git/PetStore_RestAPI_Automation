@@ -1,0 +1,25 @@
+13:32:54.329 [main] INFO  api.test.userTests - **********Creating User**************
+13:32:58.887 [main] INFO  api.test.userTests - **********User is created**************
+13:32:58.917 [main] INFO  api.test.userTests - **********Reading User Info**************
+13:33:00.886 [main] INFO  api.test.userTests - **********Updating User**************
+13:33:02.793 [main] INFO  api.test.userTests - **********Deleting User**************
+16:45:01.584 [main] INFO  api.test.userTests2 - **********Creating User**************
+16:45:08.273 [main] INFO  api.test.userTests2 - **********User is created**************
+16:45:08.298 [main] INFO  api.test.userTests2 - **********Reading User Info**************
+16:45:10.476 [main] INFO  api.test.userTests2 - **********Updating User**************
+16:45:12.711 [main] INFO  api.test.userTests2 - **********Deleting User**************
+16:54:16.647 [main] INFO  api.test.userTests - **********Creating User**************
+16:54:24.914 [main] INFO  api.test.userTests - **********User is created**************
+16:54:24.919 [main] INFO  api.test.userTests - **********Reading User Info**************
+16:54:26.696 [main] INFO  api.test.userTests - **********Updating User**************
+16:54:28.741 [main] INFO  api.test.userTests - **********Deleting User**************
+16:58:31.904 [main] INFO  api.test.userTests2 - **********Creating User**************
+16:58:39.523 [main] INFO  api.test.userTests2 - **********User is created**************
+16:58:39.537 [main] INFO  api.test.userTests2 - **********Reading User Info**************
+16:58:41.576 [main] INFO  api.test.userTests2 - **********Updating User**************
+16:58:43.812 [main] INFO  api.test.userTests2 - **********Deleting User**************
+17:06:45.552 [main] INFO  api.test.userTests2 - **********Creating User**************
+17:06:53.026 [main] INFO  api.test.userTests2 - **********User is created**************
+17:06:53.075 [main] INFO  api.test.userTests2 - **********Reading User Info**************
+17:06:56.342 [main] INFO  api.test.userTests2 - **********Updating User**************
+17:07:00.971 [main] INFO  api.test.userTests2 - **********Deleting User**************
